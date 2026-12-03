@@ -1,4 +1,4 @@
-# TE-States: N-Qubit State Optimization & SRE Trajectory Generator
+# TES: N-Qubit State Optimization & SRE Trajectory Generator
 
 This repository accompanies the paper *Threshold entanglement sharing: quantum states with absolutely separable marginals* ([arXiv:2604.13169](https://arxiv.org/abs/2604.13169)). It contains three complementary parts:
 
